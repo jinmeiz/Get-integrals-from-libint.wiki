@@ -9,3 +9,4 @@
 # Limitation #
 
 1. Uncontracted STO-3G and cc-pVDZ only works for H and O atoms, but others can be manually added.
+2. Bohr is default unit, but can be changed on line 278.
